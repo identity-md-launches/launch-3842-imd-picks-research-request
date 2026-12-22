@@ -1,5 +1,8 @@
-# IMD PICKS Stage 1
+# IMD PICKS research — stages 1–2
 
-[Statistics specialist report](specialist-stats.md) covers the 14 NHL and NBA events starting December 23, 2026 UTC. Each game has a primary forecast, a distinct runner-up, and full-win probabilities under base, favorable, and adverse lineup assumptions.
+This repository contains research for 14 NHL and NBA events starting December 23, 2026 UTC.
 
-The report uses a pregame snapshot with results through December 21. The forecast thresholds are model reference lines. Prices and event-specific listings were not observed, so the report gives no implied probabilities, EV, or value verdict. The model, public sources, and unresolved inputs are documented in the report.
+- [Stage 1 — statistics](specialist-stats.md): model inputs, lineup assumptions, forecast probabilities, and source facts.
+- [Stage 2 — markets](specialist-markets.md): permitted-market selection, observed-price ledger, settlement-rule check, price gaps, and handoff limits.
+
+Stage 2 is not a betting recommendation. Most event prices were not observed; its lone exact-line mathematical comparison is explicitly marked as an inference and has no value grade.
